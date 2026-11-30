@@ -204,9 +204,9 @@ h1 span,
 
 .hero-emblem {
   position: relative;
-  width: min(30vw, 340px);
+  width: min(30vw, 480px);
   aspect-ratio: 1;
-  border: 1px solid rgba(243, 106, 125, .35);
+  border: 1px solid var(--paper);
   border-radius: 50%;
   display: grid;
   place-items: center;
