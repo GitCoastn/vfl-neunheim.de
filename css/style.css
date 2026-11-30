@@ -216,7 +216,7 @@ h1 span,
 .hero-emblem:after {
   content: '';
   position: absolute;
-  border: 1px solid rgba(243, 106, 125, .2);
+  border: 1px solid var(--paper);
   border-radius: 50%;
 }
 
@@ -233,7 +233,7 @@ h1 span,
   width: 48%;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: var(--red-accent);
+  background: var(--paper);
   color: var(--wine);
   display: flex;
   flex-direction: column;
@@ -243,7 +243,6 @@ h1 span,
 }
 
 .emblem-ring img {
-  height: 45%;
   width: 45%;
 }
 
@@ -257,7 +256,7 @@ h1 span,
 
 .ball {
   position: absolute;
-  color: var(--red-accent);
+  color: var(--paper);
   font-size: .65rem;
 }
 
