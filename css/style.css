@@ -71,13 +71,6 @@ body {
   place-items: center;
   width: 42px;
   height: 42px;
-  border-radius: 50%;
-  background: var(--red-accent);
-  color: var(--wine);
-  font-family: var(--display);
-  font-weight: 800;
-  font-size: .95rem;
-  letter-spacing: -.08em;
 }
 
 .brand-name {
