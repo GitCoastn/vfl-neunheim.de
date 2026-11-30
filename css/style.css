@@ -104,7 +104,7 @@ body {
   border-color: rgba(255, 255, 255, .35);
 }
 
-.btn-lime {
+.btn-colored {
   --bs-btn-color: var(--wine);
   --bs-btn-bg: var(--red-accent);
   --bs-btn-border-color: var(--red-accent);
