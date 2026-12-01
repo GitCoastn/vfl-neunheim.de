@@ -16,8 +16,8 @@
 
 :root {
   --wine: #2c1018;
-  --wine-2: #3c1722;
-  --red-accent: #f36a7d;
+  --wine-2: #380000;
+  --red-accent: #ff0000;
   --paper: #f7f3f2;
   --ink: #231719;
   --muted: #75696b;
@@ -306,7 +306,7 @@ h1 span,
 
 .intro-section .section-title em,
 .contact-section .section-title em {
-  color: #a9364c;
+  color: var(--red-accent);
 }
 
 .intro-text {
