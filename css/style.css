@@ -19,6 +19,7 @@
   --wine-2: #1b0000;
   --red-accent: #b10000;
   --paper: #f7f3f2;
+  --lighterpaper: #fff;
   --ink: #231719;
   --muted: #75696b;
   --line: #e5dcdd;
@@ -119,7 +120,7 @@ body {
   position: relative;
   overflow: hidden;
   background: var(--wine);
-  color: #fff;
+  color: var(--lighterpaper);
 }
 
 .hero-grid {
@@ -291,7 +292,7 @@ h1 span,
 }
 
 .intro-section {
-  background: #fff;
+  background: var(--lighterpaper);
 }
 
 .section-kicker {
@@ -336,7 +337,7 @@ h1 span,
 }
 
 .sports-section {
-  background: white;
+  background: var(--lighterpaper);
 }
 
 .section-aside {
@@ -351,7 +352,7 @@ h1 span,
   height: 100%;
   min-height: 270px;
   padding: 2rem;
-  background: #fff;
+  background: var(--lighterpaper);
   border: 1px solid #ece5e6;
   transition: transform .2s ease, border-color .2s ease;
 }
@@ -363,7 +364,7 @@ h1 span,
 
 .sport-featured {
   background: var(--wine);
-  color: #fff;
+  color: var(--lighterpaper);
   border-color: var(--wine);
 }
 
@@ -436,7 +437,7 @@ h1 span,
 }
 
 .sport-join .sport-icon {
-  background: #fff;
+  background: var(--lighterpaper);
 }
 
 .news-section {
@@ -461,7 +462,7 @@ h1 span,
   flex: 0 0 calc((100% - 2 * var(--news-gap)) / 3);
   min-width: 0;
   min-height: 270px;
-  background: var(--paper);
+  background: var(--lighterpaper);
   border: 1px solid #ece5e6;
   transition: border-color .2s ease;
 }
@@ -541,7 +542,7 @@ h1 span,
   width: 42px;
   height: 42px;
   border: 1px solid var(--line);
-  background: #fff;
+  background: var(--lighterpaper);
   color: var(--wine);
   cursor: pointer;
 }
@@ -549,7 +550,7 @@ h1 span,
 .news-control:hover {
   border-color: var(--wine);
   background: var(--wine);
-  color: #fff;
+  color: var(--lighterpaper);
 }
 
 .events-section {
@@ -602,7 +603,7 @@ h1 span,
 }
 
 .btn-dark-green {
-  --bs-btn-color: #fff;
+  --bs-btn-color: var(--lighterpaper);
   --bs-btn-bg: var(--wine);
   --bs-btn-border-color: var(--wine);
   --bs-btn-hover-color: var(--red-accent);
@@ -616,7 +617,7 @@ h1 span,
 .join-banner {
   padding: 65px 0;
   background: var(--wine);
-  color: #fff;
+  color: var(--lighterpaper);
 }
 
 .join-banner .section-kicker {
@@ -639,7 +640,7 @@ h1 span,
 
 .contact-card {
   padding: 2.2rem 2.4rem;
-  background: #fff;
+  background: var(--lighterpaper);
   border: 1px solid #ece5e6;
 }
 
@@ -697,7 +698,7 @@ h1 span,
 
 .site-footer {
   background: #210b11;
-  color: #fff;
+  color: var(--lighterpaper);
   padding: 2.5rem 0;
 }
 
@@ -705,7 +706,7 @@ h1 span,
   display: inline-flex;
   align-items: center;
   gap: .75rem;
-  color: #fff;
+  color: var(--lighterpaper);
   text-decoration: none;
   font-family: var(--display);
   font-size: .9rem;
