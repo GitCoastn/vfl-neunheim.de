@@ -230,7 +230,7 @@ h1 span,
 
 .emblem-ring {
   z-index: 1;
-  width: 48%;
+  width: 50%;
   aspect-ratio: 1;
   border-radius: 50%;
   background: var(--paper);
