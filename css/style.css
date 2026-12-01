@@ -439,6 +439,123 @@ h1 span,
   background: #fff;
 }
 
+.news-section {
+  background: #fff;
+}
+
+.news-section .section-title em {
+  color: #a9364c;
+}
+
+.news-carousel {
+  --news-gap: 1rem;
+}
+
+.news-viewport {
+  overflow: hidden;
+}
+
+.news-track {
+  display: flex;
+  gap: var(--news-gap);
+  transition: transform .45s ease;
+}
+
+.news-card {
+  flex: 0 0 calc((100% - 2 * var(--news-gap)) / 3);
+  min-width: 0;
+  min-height: 270px;
+  background: var(--paper);
+  border: 1px solid #ece5e6;
+  transition: border-color .2s ease;
+}
+
+.news-card:hover {
+  border-color: #c57986;
+}
+
+.news-card-link {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100%;
+  padding: 1.8rem;
+  color: inherit;
+  text-decoration: none;
+}
+
+.news-card-link:focus-visible,
+.news-control:focus-visible {
+  outline: 3px solid var(--red-accent);
+  outline-offset: 3px;
+}
+
+.news-category {
+  margin-bottom: 1.2rem;
+  color: #a9364c;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.news-card h3 {
+  font: 700 1.25rem/1.3 var(--display);
+  letter-spacing: -.035em;
+}
+
+.news-card p {
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.7;
+}
+
+.news-card-more {
+  margin-top: auto;
+  color: var(--wine);
+  font-size: .82rem;
+  font-weight: 700;
+}
+
+.news-card-more i {
+  margin-left: .35rem;
+}
+
+.news-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}
+
+.news-counter {
+  color: var(--muted);
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+}
+
+.news-current {
+  color: var(--wine);
+}
+
+.news-control {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--wine);
+  cursor: pointer;
+}
+
+.news-control:hover {
+  border-color: var(--wine);
+  background: var(--wine);
+  color: #fff;
+}
+
 .events-section {
   background: #fff;
 }
@@ -665,6 +782,11 @@ h1 span,
 
   .sport-card {
     min-height: 245px;
+  }
+
+  .news-card {
+    flex-basis: 100%;
+    min-height: 250px;
   }
 }
 
