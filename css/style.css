@@ -336,7 +336,7 @@ h1 span,
 }
 
 .sports-section {
-  background: var(--paper);
+  background: white;
 }
 
 .section-aside {
@@ -440,11 +440,7 @@ h1 span,
 }
 
 .news-section {
-  background: #fff;
-}
-
-.news-section .section-title em {
-  color: #a9364c;
+  background: var(--paper);
 }
 
 .news-carousel {
@@ -557,7 +553,7 @@ h1 span,
 }
 
 .events-section {
-  background: #fff;
+  background: var(--paper);
 }
 
 .events-section .section-title em {
