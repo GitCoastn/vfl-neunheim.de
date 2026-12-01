@@ -188,7 +188,7 @@ h1 span,
   border-radius: 3px;
 }
 
-.hero-note {
+/* .hero-note {
   display: flex;
   align-items: center;
   gap: .8rem;
@@ -200,7 +200,7 @@ h1 span,
   width: 34px;
   height: 1px;
   background: var(--red-accent);
-}
+} */
 
 .hero-emblem {
   position: relative;
