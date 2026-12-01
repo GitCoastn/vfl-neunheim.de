@@ -15,9 +15,9 @@
 }
 
 :root {
-  --wine: #2c1018;
+  --wine: #808080;
   --wine-2: #380000;
-  --red-accent: #ff0000;
+  --red-accent: #840000;
   --paper: #f7f3f2;
   --ink: #231719;
   --muted: #75696b;
@@ -105,12 +105,12 @@ body {
 }
 
 .btn-colored {
-  --bs-btn-color: var(--wine);
+  --bs-btn-color: var(--paper);
   --bs-btn-bg: var(--red-accent);
   --bs-btn-border-color: var(--red-accent);
-  --bs-btn-hover-color: var(--wine);
-  --bs-btn-hover-bg: #ff8795;
-  --bs-btn-hover-border-color: #ff8795;
+  --bs-btn-hover-color: var(--paper);
+  --bs-btn-hover-bg: var(--wine-2);
+  --bs-btn-hover-border-color: var(--wine-2);
   font-weight: 700;
   border-radius: 3px;
 }
