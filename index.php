@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#b10000">
-    <meta name="description" content="VfL Neunheim 1968 e.V. – Sport, Gemeinschaft und Vereinsleben in Ellwangen-Neunheim.">
+    <meta name="description" content="VfL Neunheim 1968 e.V. – Sport, Gemeinschaft und Vereinsleben in Neunheim.">
     <title>VfL Neunheim 1968 e.V. – Gemeinsam in Bewegung</title>
     <link rel="icon" href="/img/vfl/logo.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/bootstrap.min.css" >
