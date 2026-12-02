@@ -114,14 +114,11 @@
                   foreach (array_slice($newsItems, 0, 5) as $news):
                   ?>
                     <article class="news-card">
-                      <a class="news-card-link" href="<?= htmlspecialchars($news->slug, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>">
+                      <a class="news-card-link" href="/news/aktuelles?<?= htmlspecialchars($news->slug, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>">
                         <span class="news-category"><?= htmlspecialchars($news->department, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></span>
                         <h3><?= htmlspecialchars($news->title, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></h3>
+                        <p><?= htmlspecialchars($news->excerpt, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></p>                      
                       </a>
-
-                      <?php foreach ($news->content as $line): ?>
-                        <?= $line . PHP_EOL ?>
-                      <?php endforeach; ?>
                     </article>
                   <?php endforeach;?>
               </div>
