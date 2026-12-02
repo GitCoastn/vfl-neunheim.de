@@ -86,41 +86,44 @@
           <div class="news-carousel" role="region" aria-roledescription="Karussell" aria-label="Beispielhafte VfL-News">
             <div class="news-viewport" id="news-viewport">
               <div class="news-track">
-                <article class="news-card">
+                <!--<article class="news-card">
                   <a class="news-card-link" href="#sport">
                     <span class="news-category">Nachwuchs</span>
                     <h3>Gemeinsam wachsen, gemeinsam spielen</h3>
                     <p>Im Jugendfußball zählen Teamgeist, Bewegung und Freude am gemeinsamen Spiel.</p>
                   </a>
-                </article>
-                <article class="news-card">
-                  <a class="news-card-link" href="#sport">
-                    <span class="news-category">Fitness &amp; Gymnastik</span>
-                    <h3>Bewegung tut gut – am besten zusammen</h3>
-                    <p>Bei den VfL-Angeboten stehen Aktivsein und die Gemeinschaft im Mittelpunkt.</p>
-                  </a>
-                </article>
-                <article class="news-card">
-                  <a class="news-card-link" href="#termine">
-                    <span class="news-category">Vereinsleben</span>
-                    <h3>Neunheim feiert gemeinsam Fasching</h3>
-                    <p>Mit Kinderfasching und Rosenmontag gehört die närrische Zeit zum Vereinsjahr.</p>
-                  </a>
-                </article>
-                <article class="news-card">
-                  <a class="news-card-link" href="#sport">
-                    <span class="news-category">Fußball</span>
-                    <h3>Als Team auf und neben dem Platz</h3>
-                    <p>Die aktiven Fußballteams treten gemeinsam mit der SGM Neunheim-Rindelbach an.</p>
-                  </a>
-                </article>
-                <article class="news-card">
-                  <a class="news-card-link" href="#kontakt">
-                    <span class="news-category">Gemeinschaft</span>
-                    <h3>Ein Verein lebt vom Mitmachen</h3>
-                    <p>Ob auf dem Sportplatz oder hinter den Kulissen – jede helfende Hand zählt.</p>
-                  </a>
-                </article>
+                </article>-->
+                <?php
+                  $newsFile = __DIR__ . '/aktuelles/news/news.json';
+                  $json = file_get_contents($newsFile);
+
+                  if ($json === false) {
+                      throw new RuntimeException('Die News-Datei konnte nicht gelesen werden.');
+                  }
+
+                  $newsItems = json_decode($json);
+
+                  if (json_last_error() !== JSON_ERROR_NONE || !is_array($newsItems)) {
+                      throw new RuntimeException('Die News-Datei enthält kein gültiges JSON-Array.');
+                  }
+
+                  usort($newsItems, static function ($a, $b) {
+                      return strtotime($b->date ?? '') <=> strtotime($a->date ?? '');
+                  });
+
+                  foreach (array_slice($newsItems, 0, 5) as $news):
+                  ?>
+                    <article class="news-card">
+                      <a class="news-card-link" href="<?= htmlspecialchars($news->slug, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>">
+                        <span class="news-category"><?= htmlspecialchars($news->department, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></span>
+                        <h3><?= htmlspecialchars($news->title, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></h3>
+                      </a>
+
+                      <?php foreach ($news->content as $line): ?>
+                        <?= $line . PHP_EOL ?>
+                      <?php endforeach; ?>
+                    </article>
+                  <?php endforeach;?>
               </div>
             </div>
             <div class="news-controls">
