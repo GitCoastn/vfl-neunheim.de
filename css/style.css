@@ -461,7 +461,6 @@ h1 span,
 .news-card {
   flex: 0 0 calc((100% - 2 * var(--news-gap)) / 3);
   min-width: 0;
-  min-height: 270px;
   background: var(--lighterpaper);
   border: 1px solid #ece5e6;
   transition: border-color .2s ease;
