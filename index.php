@@ -111,7 +111,7 @@
                       return strtotime($b->date ?? '') <=> strtotime($a->date ?? '');
                   });
 
-                  foreach (array_slice($newsItems, 0, 5) as $news):
+                  foreach (array_slice($newsItems, 0, 10) as $news):
                   ?>
                     <article class="news-card">
                       <a class="news-card-link" href="/news/aktuelles?<?= htmlspecialchars($news->slug, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>">
