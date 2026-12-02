@@ -91,7 +91,6 @@
                     <span class="news-category">Nachwuchs</span>
                     <h3>Gemeinsam wachsen, gemeinsam spielen</h3>
                     <p>Im Jugendfußball zählen Teamgeist, Bewegung und Freude am gemeinsamen Spiel.</p>
-                    <span class="news-card-more">Jugend entdecken <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
                   </a>
                 </article>
                 <article class="news-card">
@@ -99,7 +98,6 @@
                     <span class="news-category">Fitness &amp; Gymnastik</span>
                     <h3>Bewegung tut gut – am besten zusammen</h3>
                     <p>Bei den VfL-Angeboten stehen Aktivsein und die Gemeinschaft im Mittelpunkt.</p>
-                    <span class="news-card-more">Angebote ansehen <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
                   </a>
                 </article>
                 <article class="news-card">
@@ -107,7 +105,6 @@
                     <span class="news-category">Vereinsleben</span>
                     <h3>Neunheim feiert gemeinsam Fasching</h3>
                     <p>Mit Kinderfasching und Rosenmontag gehört die närrische Zeit zum Vereinsjahr.</p>
-                    <span class="news-card-more">Veranstaltungen entdecken <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
                   </a>
                 </article>
                 <article class="news-card">
@@ -115,7 +112,6 @@
                     <span class="news-category">Fußball</span>
                     <h3>Als Team auf und neben dem Platz</h3>
                     <p>Die aktiven Fußballteams treten gemeinsam mit der SGM Neunheim-Rindelbach an.</p>
-                    <span class="news-card-more">Mehr zum Sport <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
                   </a>
                 </article>
                 <article class="news-card">
@@ -123,7 +119,6 @@
                     <span class="news-category">Gemeinschaft</span>
                     <h3>Ein Verein lebt vom Mitmachen</h3>
                     <p>Ob auf dem Sportplatz oder hinter den Kulissen – jede helfende Hand zählt.</p>
-                    <span class="news-card-more">Kontakt aufnehmen <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
                   </a>
                 </article>
               </div>
