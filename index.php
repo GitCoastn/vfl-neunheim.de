@@ -80,19 +80,12 @@
       <section class="news-section section-pad" id="news">
         <div class="container">
           <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
-            <div><p class="section-kicker">02 / Aktuelles aus dem Verein</p><h2 class="section-title mb-0">Was beim VfL <em>bewegt.</em></h2></div>
+            <div><p class="section-kicker">02 / Aktuelles aus dem Verein</p><h2 class="section-title mb-0">Was sich bei <em>uns</em> bewegt.</h2></div>
             <p class="section-aside mb-md-1">Die aktuellsten News und Informationen.</p>
           </div>
           <div class="news-carousel" role="region" aria-roledescription="Karussell" aria-label="Beispielhafte VfL-News">
             <div class="news-viewport" id="news-viewport">
               <div class="news-track">
-                <!--<article class="news-card">
-                  <a class="news-card-link" href="#sport">
-                    <span class="news-category">Nachwuchs</span>
-                    <h3>Gemeinsam wachsen, gemeinsam spielen</h3>
-                    <p>Im Jugendfußball zählen Teamgeist, Bewegung und Freude am gemeinsamen Spiel.</p>
-                  </a>
-                </article>-->
                 <?php
                   $newsFile = __DIR__ . '/aktuelles/news/news.json';
                   $json = file_get_contents($newsFile);
@@ -124,7 +117,7 @@
               </div>
             </div>
             <div class="news-controls">
-              <span class="news-counter" aria-hidden="true"><span class="news-current">01</span> / 05</span>
+              <span class="news-counter" aria-hidden="true"><span class="news-current">01</span> / 10</span>
               <div class="d-flex gap-2">
                 <button class="news-control" type="button" data-news-action="previous" aria-label="Vorherige News" aria-controls="news-viewport"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
                 <button class="news-control" type="button" data-news-action="toggle" aria-label="Automatische Rotation pausieren"><i class="fa-solid fa-pause" aria-hidden="true"></i></button>
