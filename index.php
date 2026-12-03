@@ -107,7 +107,7 @@
                   foreach (array_slice($newsItems, 0, 10) as $news):
                   ?>
                     <article class="news-card">
-                      <a class="news-card-link" href="/news/aktuelles?<?= htmlspecialchars($news->slug, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>">
+                      <a class="news-card-link" href="/aktuelles/news/<?= htmlspecialchars($news->slug, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>">
                         <span class="news-category"><?= htmlspecialchars($news->department, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></span>
                         <h3><?= htmlspecialchars($news->title, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></h3>
                         <p><?= htmlspecialchars($news->excerpt, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></p>                      
