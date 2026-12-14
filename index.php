@@ -70,8 +70,15 @@
             </div>
             <div class="col-lg-7">
               <p class="intro-text">Der VfL Neunheim 1968 e.V. ist ein fester Bestandteil im Leben der Neunheimer. Nicht nur mit sportlichen Aktivitäten, sondern auch durch das Veranstalten von Events und Gemeinschaftsaktionen versuchen wir gemeinsam mit dem Förderverein, das Leben in der Region zu berreichern und gesellschaftliche Lücken zu schließen.</p>
-              <p class="muted-copy mb-4">Du wärst erstaunt, wo wir überall unsere Finger im Spiel haben und gleichzeitig sind wir uns sicher: Mit Dir können wir noch mehr erreichen.</p>
-              <a class="text-link" href="https://www.vfl-neunheim.de/" target="_blank" rel="noopener">Mehr über den Verein auf der bisherigen Website <i class="fa-solid fa-arrow-turn-up"></i></a>
+              <p class="muted-copy mb-4">Du wärst erstaunt, wo wir überall unsere Finger im Spiel haben. Und gleichzeitig sind wir uns sicher: Mit Dir können wir noch mehr erreichen.</p>
+              <p class="muted-copy mb-4">
+                Drum schau gerne in unserem 
+                <a class="text-link" href="#" target="_blank" rel="noopener">Veranstaltungskalender <i class="fa-solid fa-arrow-turn-up"></i></a>
+                vorbei, oder informiere dich über unsere 
+                <a class="text-link" href="#" target="_blank" rel="noopener">Abteilungen <i class="fa-solid fa-arrow-turn-up"></i></a>
+                . Direkt unter diesem Abschnitt findest zu zudem alle aktuellen News und Informationen rund um den Verein.
+              </p>
+              
             </div>
           </div>
         </div>
