@@ -73,10 +73,11 @@
               <p class="muted-copy mb-4">Du wärst erstaunt, wo wir überall unsere Finger im Spiel haben. Und gleichzeitig sind wir uns sicher: Mit Dir können wir noch mehr erreichen.</p>
               <p class="muted-copy mb-4">
                 Drum schau gerne in unserem 
-                <a class="text-link" href="#" target="_blank" rel="noopener">Veranstaltungskalender <i class="fa-solid fa-arrow-turn-up"></i></a>
+                <a class="text-link" href="#" target="_blank" rel="noopener">Veranstaltungskalender<i class="fa-solid fa-arrow-turn-up"></i></a>
                 vorbei, oder informiere dich über unsere 
-                <a class="text-link" href="#" target="_blank" rel="noopener">Abteilungen <i class="fa-solid fa-arrow-turn-up"></i></a>
-                . Direkt unter diesem Abschnitt findest zu zudem alle aktuellen News und Informationen rund um den Verein.
+                <a class="text-link" href="#" target="_blank" rel="noopener">Abteilungen<i class="fa-solid fa-arrow-turn-up"></i></a>.
+                <br/>
+                Direkt unter diesem Abschnitt findest zu zudem alle Neuigkeiten rund um den Verein.
               </p>
               
             </div>
