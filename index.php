@@ -45,7 +45,7 @@
         <div class="container position-relative">
           <div class="row align-items-center min-vh-hero">
             <div class="col-lg-7 py-5">
-              <p class="eyebrow"><span class="eyebrow-dot"></span> Ellwangen-Neunheim · seit 1968</p>
+              <p class="eyebrow"><span class="eyebrow-dot"></span> 48.9642° Nord, 10.1624° Ost - Im Herzen der Ostalb. Seit 1968.</p>
               <h1>Hier zählt<br><span>das Miteinander.</span></h1>
               <p class="hero-copy">Sport, Gemeinschaft und echte Vereinsmomente – willkommen beim VfL Neunheim. Schön, dass du da bist.</p>
               <div class="d-flex flex-wrap gap-3 mt-4">
