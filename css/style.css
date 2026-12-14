@@ -1,3 +1,4 @@
+/* Fonts and design tokens */
 @font-face {
   font-family: "DM Sans";
   src: url("../fonts/dm-sans/DMSans-VariableFont_opsz,wght.ttf") format("truetype");
@@ -31,6 +32,7 @@
   box-sizing: border-box;
 }
 
+/* Global defaults */
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 82px;
@@ -57,6 +59,7 @@ body {
   top: 1rem;
 }
 
+/* Navigation and buttons */
 .site-nav {
   background: var(--wine);
   padding: .8rem 0;
@@ -116,6 +119,7 @@ body {
   border-radius: 3px;
 }
 
+/* Hero section */
 .hero {
   position: relative;
   overflow: hidden;
@@ -188,20 +192,6 @@ h1 span,
 .hero .btn-outline-light {
   border-radius: 3px;
 }
-
-/* .hero-note {
-  display: flex;
-  align-items: center;
-  gap: .8rem;
-  color: #d0c0c2;
-  font-size: .82rem;
-}
-
-.note-line {
-  width: 34px;
-  height: 1px;
-  background: var(--red-accent);
-} */
 
 .hero-emblem {
   position: relative;
@@ -287,6 +277,7 @@ h1 span,
   color: var(--red-accent);
 }
 
+/* Shared section layout and intro */
 .section-pad {
   padding: 105px 0;
 }
@@ -336,6 +327,7 @@ h1 span,
   margin-left: .35rem;
 }
 
+/* Sports section */
 .sports-section {
   background: var(--lighterpaper);
 }
@@ -440,6 +432,7 @@ h1 span,
   background: var(--lighterpaper);
 }
 
+/* News carousel */
 .news-section {
   background: var(--paper);
 }
@@ -506,17 +499,6 @@ h1 span,
   line-height: 1.7;
 }
 
-.news-card-more {
-  margin-top: auto;
-  color: var(--wine);
-  font-size: .82rem;
-  font-weight: 700;
-}
-
-.news-card-more i {
-  margin-left: .35rem;
-}
-
 .news-controls {
   display: flex;
   align-items: center;
@@ -552,6 +534,7 @@ h1 span,
   color: var(--lighterpaper);
 }
 
+/* Events section */
 .events-section {
   background: var(--paper);
 }
@@ -613,6 +596,7 @@ h1 span,
   padding: .8rem 1.1rem;
 }
 
+/* Join banner */
 .join-banner {
   padding: 65px 0;
   background: var(--wine);
@@ -633,6 +617,7 @@ h1 span,
   color: #d0c0c2;
 }
 
+/* Contact section */
 .contact-section {
   background: var(--paper);
 }
@@ -695,6 +680,7 @@ h1 span,
   margin-left: .3rem;
 }
 
+/* Footer */
 .site-footer {
   background: #210b11;
   color: var(--lighterpaper);
@@ -743,6 +729,7 @@ h1 span,
   margin: 0 .6rem;
 }
 
+/* Responsive adjustments */
 @media (max-width: 767.98px) {
   .min-vh-hero {
     min-height: 590px;
