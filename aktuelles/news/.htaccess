@@ -1,3 +1,5 @@
+DirectoryIndex default.php
+
 RewriteEngine On
 
 RewriteCond %{REQUEST_FILENAME} !-f
