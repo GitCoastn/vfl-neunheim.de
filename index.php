@@ -47,7 +47,7 @@
             <div class="col-lg-7 py-5">
               <p class="eyebrow"><span class="eyebrow-dot"></span> 48.9642° Nord, 10.1624° Ost - Im Herzen der Ostalb. Seit 1968.</p>
               <h1>Hier zählt<br><span>das Miteinander.</span></h1>
-              <p class="hero-copy">Sport, Gemeinschaft und echte Vereinsmomente – willkommen beim VfL Neunheim. Schön, dass du da bist.</p>
+              <p class="hero-copy">Sport, Gemeinschaft und Ehrenamt – Willkommen beim VfL Neunheim. Schön, dass du da bist.</p>
               <div class="d-flex flex-wrap gap-3 mt-4">
                 <a class="btn btn-colored btn-lg" href="#sport">Unser Angebot entdecken <i class="fa-solid fa-arrow-turn-down"></i></a>
                 <a class="btn btn-outline-light btn-lg" href="#kontakt">Kontakt aufnehmen</a>
@@ -69,7 +69,7 @@
               <h2 class="section-title">Neunheim.<br><em>... und darüber hinaus.</em></h2>
             </div>
             <div class="col-lg-7">
-              <p class="intro-text">Der VfL Neunheim 1968 e.V. ist ein fester Teil des Lebens in Ellwangen-Neunheim. Bei uns treffen Bewegung und Begegnung zusammen – auf dem Platz, in der Halle und bei gemeinsamen Veranstaltungen.</p>
+              <p class="intro-text">Der VfL Neunheim 1968 e.V. ist ein fester Bestandteil im Leben der Neunheimer. Nicht nur mit sportlichen Aktivitäten, sondern auch durch das Veranstalten von Events und Gemeinschaftsaktionen versuchen wir gemeinsam mit dem Förderverein, das Leben in der Region zu berreichern und Lücken zu schließen.</p>
               <p class="muted-copy mb-4">Ob du selbst aktiv werden, den Nachwuchs unterstützen oder einfach das Vereinsleben kennenlernen möchtest: Beim VfL ist Platz für dich.</p>
               <a class="text-link" href="https://www.vfl-neunheim.de/" target="_blank" rel="noopener">Mehr über den Verein auf der bisherigen Website <i class="fa-solid fa-arrow-turn-up"></i></a>
             </div>
