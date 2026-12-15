@@ -16,7 +16,7 @@
     <?php
       $sitePagePrefix = '';
       $activeSiteNavItem = '';
-      require __DIR__ . '/includes/site-navigation.php';
+      require __DIR__ . '/static/navigation.php';
     ?>
 
     <main id="inhalt">
@@ -175,7 +175,7 @@
       </section>
     </main>
 
-    <?php require __DIR__ . '/includes/site-footer.php'; ?>
+    <?php require __DIR__ . '/static/footer.php'; ?>
 
     <script src="/js/bootstrap.bundle.min.js"></script>
     <script src="/js/main.js"></script>

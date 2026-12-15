@@ -110,7 +110,7 @@ $pageDescription = $article !== null
     <?php
       $sitePagePrefix = '/';
       $activeSiteNavItem = 'news';
-      require dirname(__DIR__, 2) . '/includes/site-navigation.php';
+      require dirname(__DIR__, 2) . '/static/navigation.php';
     ?>
 
     <main id="inhalt">
@@ -228,7 +228,7 @@ $pageDescription = $article !== null
       </section>
     </main>
 
-    <?php require dirname(__DIR__, 2) . '/includes/site-footer.php'; ?>
+    <?php require dirname(__DIR__, 2) . '/static/footer.php'; ?>
 
     <script src="/js/bootstrap.bundle.min.js"></script>
     <script src="/js/main.js"></script>
